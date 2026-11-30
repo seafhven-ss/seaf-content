@@ -13,9 +13,9 @@ source_url: https://www.krea.ai/docs/changelog
 source_date: 2026-11-27
 source_type: official
 sku: Krea Motion
-status: draft
+status: published
 episode: 2026-11-30
 figure: "5"
 figure_unit: 次并行动态导出
-figure_unit_en: concurrent Motion exports
+figure_unit_en: concurrent Motion export
 ---

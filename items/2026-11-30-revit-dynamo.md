@@ -13,7 +13,7 @@ source_url: https://www.autodesk.com/blogs/aec/2026/11/10/whats-new-in-revit-202
 source_date: 2026-11-10
 source_type: official
 sku: DynamoMCP
-status: draft
+status: published
 episode: 2026-11-30
 figure: "2027.3"
 figure_unit: 版本

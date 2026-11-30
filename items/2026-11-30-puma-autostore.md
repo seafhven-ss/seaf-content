@@ -13,7 +13,7 @@ source_url: https://www.latimes.com/business/story/2026-11-28/puma-autonomous-ro
 source_date: 2026-11-28
 source_type: media
 sku: AutoStore
-status: draft
+status: published
 episode: 2026-11-30
 thumb: /thumbs/2026-11-30-puma-autostore.jpg
 figure: "170"
