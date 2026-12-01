@@ -13,6 +13,6 @@ source_url: https://www.figma.com/release-notes/
 source_date: 2026-11-30
 source_type: official
 sku: Figma skills
-status: draft
+status: published
 episode: 2026-12-01
 ---

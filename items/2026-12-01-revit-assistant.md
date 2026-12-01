@@ -13,6 +13,6 @@ source_url: https://www.autodesk.com/blogs/aec/2026/11/25/prompt-to-practice-wha
 source_date: 2026-11-25
 source_type: official
 sku: Autodesk Assistant in Revit
-status: draft
+status: published
 episode: 2026-12-01
 ---
