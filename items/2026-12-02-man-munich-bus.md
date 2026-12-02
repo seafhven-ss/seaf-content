@@ -13,7 +13,7 @@ source_url: https://roboticsandautomationnews.com/2026/12/01/man-takes-autonomou
 source_date: 2026-12-01
 source_type: media
 sku: Lion's City 12 E
-status: draft
+status: published
 episode: 2026-12-02
 thumb: /thumbs/2026-12-02-man-munich-bus.jpg
 figure: "2000"

@@ -13,7 +13,7 @@ source_url: https://overturemaps.org/announcements/2026/overture-maps-foundation
 source_date: 2026-12-01
 source_type: official
 sku: NVIDIA GeoNeMo
-status: draft
+status: published
 episode: 2026-12-02
 thumb: /thumbs/2026-12-02-geonemo-overture.jpg
 figure: "25亿"

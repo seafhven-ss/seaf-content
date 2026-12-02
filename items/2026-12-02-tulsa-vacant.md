@@ -12,7 +12,7 @@ source_name: Archinect
 source_url: https://archinect.com/news/article/150577079/harvard-clemson-fau-researchers-using-ai-to-identify-abandoned-and-dilapidated-homes
 source_date: 2026-11-30
 source_type: media
-status: draft
+status: published
 episode: 2026-12-02
 thumb: /thumbs/2026-12-02-tulsa-vacant.jpg
 figure: "15万"

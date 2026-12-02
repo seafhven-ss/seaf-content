@@ -13,7 +13,7 @@ source_url: https://blogs.nvidia.com/blog/wireless-networks-physical-ai/
 source_date: 2026-12-01
 source_type: official
 sku: NVIDIA Aerial Sense
-status: draft
+status: published
 episode: 2026-12-02
 thumb: /thumbs/2026-12-02-aerial-parking.jpg
 ---
