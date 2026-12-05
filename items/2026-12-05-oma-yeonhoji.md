@@ -12,7 +12,7 @@ source_name: Designboom
 source_url: https://www.designboom.com/architecture/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn/
 source_date: 2026-12-04
 source_type: media
-status: draft
+status: published
 episode: 2026-12-05
 thumb: /thumbs/2026-12-05-oma-yeonhoji.jpg
 figure: "10"

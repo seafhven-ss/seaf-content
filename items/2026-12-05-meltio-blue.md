@@ -13,7 +13,7 @@ source_url: https://roboticsandautomationnews.com/2026/12/04/petrawell-installs-
 source_date: 2026-12-04
 source_type: media
 sku: Meltio Engine Blue
-status: draft
+status: published
 episode: 2026-12-05
 thumb: /thumbs/2026-12-05-meltio-blue.jpg
 ---

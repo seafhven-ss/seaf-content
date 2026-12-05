@@ -13,7 +13,7 @@ source_url: https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-ro
 source_date: 2026-12-04
 source_type: media
 sku: Inbolt Standard
-status: draft
+status: published
 episode: 2026-12-05
 thumb: /thumbs/2026-12-05-inbolt-cad.jpg
 figure: "10分钟"

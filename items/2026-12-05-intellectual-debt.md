@@ -12,6 +12,6 @@ source_name: Noema
 source_url: https://www.noemamag.com/intellectual-debt-after-generative-ai/
 source_date: 2026-12-03
 source_type: media
-status: draft
+status: published
 episode: 2026-12-05
 ---
